@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "WebVerify - Fake vs Genuine Website Detector",
+  "version": "1.0",
+  "description": "Instantly detect whether a website is fake or genuine. AI-powered analysis of URLs to identify phishing attempts, typosquatting, and malicious patterns using Gemini 2.5 Flash.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "WebVerify - Check if website is fake or genuine"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

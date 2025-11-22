@@ -1,0 +1,5 @@
+{
+  "name": "WebVerify AI URL Scanner",
+  "description": "An AI-powered cybersecurity tool that analyzes URLs for phishing attempts, typosquatting, and malicious patterns using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}

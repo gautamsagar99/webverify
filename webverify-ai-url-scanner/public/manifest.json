@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "WebVerify AI URL Scanner",
+  "version": "1.0",
+  "description": "An AI-powered cybersecurity tool that analyzes URLs for phishing and malicious patterns.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "WebVerify AI"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}
